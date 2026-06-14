@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+scikit-learn
+nltk
+spacy
+newspaper3k
+shap
+matplotlib
+seaborn
+beautifulsoup4
+lxml
+lxml_html_clean
+requests
+vaderSentiment
+nrclex
